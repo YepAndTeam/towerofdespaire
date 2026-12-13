@@ -18,7 +18,7 @@
 ## Team & Responsibilities
 | Member | Role | Branch / PR |
 |---|---|---|
-| **YepAndTeam (твоё имя)** | Enemies + AI (spawning, route movement, HP bar HUD, boss abilities & audio) | `Enemy-AI` ([PR #1](https://github.com/YepAndTeam/towerofdespaire/pull/1)) |
-| **Samedovadov (имя друга)** | Towers + Controls (tower system, interaction HUD, tower resources) | `tower` ([PR #2](https://github.com/YepAndTeam/towerofdespaire/pull/2)) |
-| **Участник 3** | Levels + Balance / Maps | `...` |
-| **Участник 4** | Sound + UI + Languages / Saves | `...` |
+| **YepAndTeam** | Enemies + AI (spawning, route movement, HP bar HUD, boss abilities & audio) | `Enemy-AI` ([PR #1](https://github.com/YepAndTeam/towerofdespaire/pull/1)) |
+| **Samedovadov** | Towers + Controls (tower system, interaction HUD, tower resources) | `tower` ([PR #2](https://github.com/YepAndTeam/towerofdespaire/pull/2)) |
+| **JetstreamSss** | Levels + Maps + Music (three maps, scenes, background music) | `map-start-music` ([PR #3](https://github.com/YepAndTeam/towerofdespaire/pull/3)) |
+| **Ramazan-droid-student** | UI + Ads + Core + Config (main menu, HUD, localization, saves, AdMob, Unity config) | `ui-ads-core` ([PR #4](https://github.com/YepAndTeam/towerofdespaire/pull/4)) |
